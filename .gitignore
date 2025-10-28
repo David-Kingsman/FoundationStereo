@@ -1,0 +1,8 @@
+pretrained_models/*
+output/*
+*.pyc
+weight/
+__pycache__
+DATA/*
+test_outputs/*
+assets/*
